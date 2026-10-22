@@ -4,7 +4,7 @@
 
 ### Applied Statistics · Biostatistics · Survival Modeling
 
-**M.S. Applied Statistics (Biostatistics), Georgia State University**  
+**M.S. Applied Statistics (Biostatistics), Candidate, Georgia State University, expected May 2027**  
 Developing flexible statistical models and inference methods for survival and biomedical data.
 
 <br>
